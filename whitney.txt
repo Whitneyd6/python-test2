@@ -1,0 +1,15 @@
+A scripting language is a programming language used to automate tasks, control other programs, or make systems more dynamic
+
+Why Scripting Languages Matter in Programming
+They reduce development time.
+They are easier for beginners (like you learning Flask & Python).
+They are essential for web development, DevOps, AI, and automation.
+Many frameworks (like Flask, Django, Node.js) are based on scripting languages. often without needing to compile the code first.
+
+Uses of Scripting Languages in Modern Computing
+Automation Example: Running a script to back up files daily using Python or Bash.
+Web Development JavaScript (front-end interactivity), PHP or Python (server-side logic).
+System Administration Bash or PowerShell scripts to install software, manage users, and monitor servers.
+Data Science & AI Python scripts automate data processing, training AI models, and generating reports.
+Testing Writing test scripts to simulate user actions and verify software works properly.
+Game Development Scripting behaviors of characters, levels, or UI logic (e.g., Lua scripts in Roblox or Unity).
